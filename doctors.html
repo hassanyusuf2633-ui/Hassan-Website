@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors Directory | Mogadisho Hospital</title>
+  <meta name="description" content="Meet the medical doctors, consultants, surgeons, pediatricians, and specialists at Mogadisho Hospital in Yaqshid District, Mogadishu. Search by specialty and book consultations.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <i class="fa-solid fa-location-dot"></i> <span data-i18n="topbar_loc">Yaqshid District, Mogadishu, Somalia</span>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-regular fa-clock"></i> <span data-i18n="topbar_timing">Emergency: 24/7 | OPD: Mon - Sun: 8:00 AM - 9:00 PM</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item">
+          <i class="fa-solid fa-phone-volume"></i> <span data-i18n="topbar_emergency_label">Emergency:</span> <a href="tel:+2540112468343">+2540112468343</a>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a>
+        </span>
+        <span class="topbar-badge" data-i18n="topbar_open_badge"><i class="fa-solid fa-circle-radiation"></i> 24/7 OPEN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN NAVIGATION BAR ==================== -->
+  <header class="navbar-wrapper">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-container" aria-label="Mogadisho Hospital Home">
+          <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-logo-img">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+          <li><a href="services.html" class="nav-link" data-i18n="nav_services">Our Services</a></li>
+          <li><a href="doctors.html" class="nav-link active" data-i18n="nav_doctors">Doctors</a></li>
+          <li><a href="departments.html" class="nav-link" data-i18n="nav_departments">Departments</a></li>
+          <li><a href="appointment.html" class="nav-link" data-i18n="nav_appointment">Appointment</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Language Switcher -->
+          <div class="lang-switch" id="langSwitchDesktop" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" title="English">
+              <span class="lang-flag">🇬🇧</span>
+              <span class="lang-code">EN</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="so" title="Af-Soomaali">
+              <span class="lang-flag">🇸🇴</span>
+              <span class="lang-code">SO</span>
+            </button>
+          </div>
+
+          <a href="appointment.html" class="btn btn-primary btn-book-appointment">
+            <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book an Appointment</span>
+          </a>
+          <button class="nav-toggle-btn" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" style="height: 42px; width: auto; object-fit: contain;">
+      </div>
+      <button class="mobile-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Language Switcher -->
+    <div class="lang-switch-mobile">
+      <div class="lang-switch" id="langSwitchMobile">
+        <button type="button" class="lang-btn active" data-lang="en">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-code">English</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="so">
+          <span class="lang-flag">🇸🇴</span>
+          <span class="lang-code">Soomaali</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span data-i18n="nav_home"><i class="fa-solid fa-house"></i> Home</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="about.html"><span data-i18n="nav_about"><i class="fa-solid fa-circle-info"></i> About Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="services.html"><span data-i18n="nav_services"><i class="fa-solid fa-stethoscope"></i> Our Services</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="doctors.html" class="active"><span data-i18n="nav_doctors"><i class="fa-solid fa-user-doctor"></i> Doctors</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="departments.html"><span data-i18n="nav_departments"><i class="fa-solid fa-hospital"></i> Departments</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="appointment.html"><span data-i18n="nav_appointment"><i class="fa-regular fa-calendar-check"></i> Appointment</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="contact.html"><span data-i18n="nav_contact"><i class="fa-solid fa-envelope"></i> Contact Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+    </nav>
+
+    <div class="mobile-nav-footer">
+      <a href="appointment.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book Appointment</span>
+      </a>
+      <a href="tel:+2540112468343" class="btn btn-emergency" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> <span data-i18n="emergency_call_btn">Emergency Call</span>
+      </a>
+      <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="chat_whatsapp">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== SUBPAGE HERO BANNER ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-angle-right"></i>
+          <span>Doctors</span>
+        </nav>
+        <h1>Our Specialist Doctors Directory</h1>
+        <p>Meet our qualified physicians, surgeons, pediatricians, cardiologists, and healthcare professionals committed to providing ethical, safe, and quality clinical care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DOCTORS DIRECTORY CONTENT ==================== -->
+  <section class="section-py bg-light-blue">
+    <div class="container">
+      
+      <!-- Demonstration Content Notice -->
+      <div class="demo-content-notice">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <div>
+          <strong>Notice Regarding Staff Profiles:</strong> The doctor profiles displayed below serve as demonstration and design sample content. They illustrate the directory layout, credentials format, and online booking integration until verified real clinical staff credentials and official schedules are confirmed by Mogadisho Hospital administration.
+        </div>
+      </div>
+
+      <!-- Search & Filtering Bar -->
+      <div class="directory-filter-bar">
+        <div class="filter-bar-grid">
+          <!-- Search input -->
+          <div class="search-input-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="doctorSearchInput" class="search-input" placeholder="Search doctor by name, qualification, or specialty...">
+          </div>
+
+          <!-- Specialty Dropdown -->
+          <div>
+            <select id="specialtySelect" class="filter-select" aria-label="Filter by specialization">
+              <option value="all">All Medical Specializations</option>
+              <option value="cardiology">Cardiology</option>
+              <option value="pediatrics">Pediatrics</option>
+              <option value="gynecology">Gynecology and Obstetrics</option>
+              <option value="surgery">General Surgery</option>
+              <option value="internal">Internal Medicine</option>
+              <option value="dentistry">Dentistry</option>
+              <option value="dermatology">Dermatology</option>
+              <option value="radiology">Radiology & Imaging</option>
+              <option value="emergency">Emergency Medicine</option>
+            </select>
+          </div>
+
+          <!-- Quick Action Reset -->
+          <div>
+            <button type="button" class="btn btn-secondary" onclick="document.getElementById('doctorSearchInput').value=''; document.getElementById('specialtySelect').value='all'; document.querySelectorAll('.filter-pill').forEach(p=>p.classList.remove('active')); document.querySelector('.filter-pill[data-specialty=\'all\']').classList.add('active'); const event = new Event('input'); document.getElementById('doctorSearchInput').dispatchEvent(event);">
+              <i class="fa-solid fa-arrows-rotate"></i> Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Tags Pill Carousel -->
+        <div class="filter-tags-scroll" style="margin-top: 18px;">
+          <button class="filter-pill active" data-specialty="all">All Specialists</button>
+          <button class="filter-pill" data-specialty="cardiology">Cardiology</button>
+          <button class="filter-pill" data-specialty="pediatrics">Pediatrics</button>
+          <button class="filter-pill" data-specialty="gynecology">Gynecology</button>
+          <button class="filter-pill" data-specialty="surgery">General Surgery</button>
+          <button class="filter-pill" data-specialty="internal">Internal Medicine</button>
+          <button class="filter-pill" data-specialty="dentistry">Dentistry</button>
+          <button class="filter-pill" data-specialty="dermatology">Dermatology</button>
+          <button class="filter-pill" data-specialty="radiology">Radiology</button>
+          <button class="filter-pill" data-specialty="emergency">Emergency</button>
+        </div>
+      </div>
+
+      <!-- Doctors Grid -->
+      <div class="doctors-grid">
+        
+        <!-- Doctor 1: Cardiology & Internal Medicine - Dr. Ahmed -->
+        <div class="doctor-card" data-specialty="cardiology internal">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-ahmed.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_5bff2e6b.jpg';" alt="Dr. Ahmed" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%;">
+            <span class="doctor-specialty-badge">Cardiology & Internal Medicine</span>
+            <span class="demo-watermark">Consultant Doctor</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Ahmed</h4>
+            <div class="doctor-qualification">MD, Consultant Physician & Cardiologist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>14+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Sat (8am - 3pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Cardiovascular & Adult Medicine</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Cardiology&doctor=Dr.+Ahmed" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2: Emergency & Acute Care - Dr. Said -->
+        <div class="doctor-card" data-specialty="emergency surgery">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-said.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_367906fd.jpg';" alt="Dr. Said" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%;">
+            <span class="doctor-specialty-badge" style="background: var(--emergency-red);">Emergency & Acute Care</span>
+            <span class="demo-watermark">Senior Specialist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Said</h4>
+            <div class="doctor-qualification">MBBS, Emergency Medicine Specialist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>10+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>24/7 Trauma Rotation</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Emergency & Trauma Care</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Emergency+Department&doctor=Dr.+Said" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3: Pediatrics & Child Health - Dr. Ali -->
+        <div class="doctor-card" data-specialty="pediatrics internal">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-ali.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_bc111a8c.jpg';" alt="Dr. Ali" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%;">
+            <span class="doctor-specialty-badge">Pediatrics & Child Health</span>
+            <span class="demo-watermark">Clinical Specialist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Ali</h4>
+            <div class="doctor-qualification">MD, Clinical Specialist & Child Healthcare</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>12+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Daily (9am - 4pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Pediatrics & Clinical Medicine</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Pediatrics&doctor=Dr.+Ali" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 4: General Surgery -->
+        <div class="doctor-card" data-specialty="surgery">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Dr. Abdirahman Shire">
+            <span class="doctor-specialty-badge">General Surgery</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Abdirahman Shire</h4>
+            <div class="doctor-qualification">FRCS, Consultant General Surgeon</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>16+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Thu (9am - 3pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Surgical Theatres</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=General+Surgery&doctor=Dr.+Abdirahman+Shire" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 5: Internal Medicine -->
+        <div class="doctor-card" data-specialty="internal">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Mohamed Dahir">
+            <span class="doctor-specialty-badge">Internal Medicine</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Mohamed Dahir</h4>
+            <div class="doctor-qualification">MD, Internal Medicine Specialist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>12+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Sat (8am - 4pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Adult Medicine & Chronic Care</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Internal+Medicine&doctor=Dr.+Mohamed+Dahir" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 6: Dentistry -->
+        <div class="doctor-card" data-specialty="dentistry">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Ifrah Nor">
+            <span class="doctor-specialty-badge">Dentistry</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Ifrah Nor</h4>
+            <div class="doctor-qualification">BDS, Senior Dental Surgeon</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>9+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Sat (8am - 5pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Dental Clinic</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Dentistry&doctor=Dr.+Ifrah+Nor" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 7: Dermatology -->
+        <div class="doctor-card" data-specialty="dermatology">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1594824813576-9c42a20b7ca9?auto=format&fit=crop&w=600&q=80" alt="Dr. Sahra Ali">
+            <span class="doctor-specialty-badge">Dermatology</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Sahra Ali</h4>
+            <div class="doctor-qualification">MD, Specialist Dermatologist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>8+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Fri (9am - 3pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Skin & Allergy Care</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Dermatology&doctor=Dr.+Sahra+Ali" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 8: Radiology -->
+        <div class="doctor-card" data-specialty="radiology">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Liban Farah">
+            <span class="doctor-specialty-badge">Radiology</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Liban Farah</h4>
+            <div class="doctor-qualification">MD, Consultant Radiologist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>13+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Daily (8am - 6pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Ultrasound & X-Ray</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Radiology&doctor=Dr.+Liban+Farah" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 9: Emergency Medicine -->
+        <div class="doctor-card" data-specialty="emergency">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Dr. Jama Yusuf">
+            <span class="doctor-specialty-badge" style="background: var(--emergency-red);">Emergency</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Jama Yusuf</h4>
+            <div class="doctor-qualification">MBBS, Emergency & Trauma Lead</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>10+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>24/7 Trauma Rotation</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Emergency & Triage</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="tel:+2540112468343" class="btn btn-emergency btn-sm" style="width: 100%;">
+                <i class="fa-solid fa-phone"></i> Emergency Standby
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 10: Pediatrics 2 -->
+        <div class="doctor-card" data-specialty="pediatrics">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Amina Guled">
+            <span class="doctor-specialty-badge">Pediatrics</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Amina Guled</h4>
+            <div class="doctor-qualification">MD, Neonatologist & Child Health</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>7+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Tue - Sun (9am - 4pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Neonatal & Immunization</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Pediatrics&doctor=Dr.+Amina+Guled" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 11: Gynecology 2 -->
+        <div class="doctor-card" data-specialty="gynecology">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1594824813576-9c42a20b7ca9?auto=format&fit=crop&w=600&q=80" alt="Dr. Fartun Aden">
+            <span class="doctor-specialty-badge">Gynecology</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Fartun Aden</h4>
+            <div class="doctor-qualification">MBBS, Women's Health Specialist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>8+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Wed - Sun (8am - 2pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Antenatal & Maternity</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Gynecology+and+Obstetrics&doctor=Dr.+Fartun+Aden" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 12: Dentistry 2 -->
+        <div class="doctor-card" data-specialty="dentistry">
+          <div class="doctor-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Hassan Roble">
+            <span class="doctor-specialty-badge">Dentistry</span>
+            <span class="demo-watermark">Sample Profile</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Hassan Roble</h4>
+            <div class="doctor-qualification">BDS, Restorative Dental Surgeon</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>6+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Fri (10am - 6pm)</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-hospital"></i> <span>Dept: <strong>Oral Surgery & Fillings</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Dentistry&doctor=Dr.+Hassan+Roble" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No Doctors Found State -->
+      <div id="noDoctorsFound" style="display: none; text-align: center; padding: 60px 20px;">
+        <i class="fa-solid fa-user-doctor" style="font-size: 3.5rem; color: var(--text-light); margin-bottom: 16px;"></i>
+        <h3>No Doctors Found Matching Your Search</h3>
+        <p>Try searching for a different doctor name or medical specialization, or contact our reception desk.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top: 14px;">Contact Hospital Desk</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== EMERGENCY CTA BANNER ==================== -->
+  <section class="emergency-cta-bar">
+    <div class="container">
+      <div class="emergency-cta-flex">
+        <div class="emergency-cta-text">
+          <h3>Need to Speak with Our Hospital Desk?</h3>
+          <p>Our triage coordinators will help you find the right doctor and verify your appointment slot.</p>
+        </div>
+        <div class="emergency-cta-actions">
+          <a href="appointment.html" class="btn btn-white btn-lg">
+            <i class="fa-regular fa-calendar-check"></i> Book an Appointment
+          </a>
+          <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo-box" aria-label="Mogadisho Hospital Home">
+            <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-footer-logo-img">
+          </a>
+          <p data-i18n="footer_desc">
+            Mogadisho Hospital is a modern, patient-first medical institution providing trustworthy, comprehensive, and compassionate healthcare to families across Mogadishu, Somalia.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Medical Doctors</a></li>
+            <li><a href="departments.html"><i class="fa-solid fa-angle-right"></i> Departments</a></li>
+            <li><a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Medical Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24/7 Emergency Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Maternal & Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> General Surgery</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Diagnostic Laboratory</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Ultrasound & Digital X-Ray</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Inpatient & Outpatient Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24-Hour Pharmacy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Hospital Contacts</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>Yaqshid District, Mogadishu, Somalia</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <a href="tel:+2540112468343">+2540112468343</a><br>
+              <a href="tel:+252617452633">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a><br>
+              WhatsApp: <a href="https://wa.me/252617452633" target="_blank">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-actions">
+            <a href="appointment.html" class="btn btn-primary btn-sm" style="flex: 1;">Book Online</a>
+            <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Chat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div>
+          &copy; 2026 <strong>MOGADISHO HOSPITAL</strong>. All Rights Reserved. "Your Health, Our Priority."
+        </div>
+        <div class="footer-bottom-links">
+          <a href="about.html">Privacy & Patient Rights</a>
+          <a href="contact.html">Emergency Guidelines</a>
+          <a href="appointment.html">Appointment Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WIDGETS ==================== -->
+  <div class="floating-widget-wrapper">
+    <a href="https://wa.me/2540112468343?text=Hello%20Mogadisho%20Hospital,%20I%20would%20like%20to%20inquire%20about%20a%20doctor's%20schedule." target="_blank" class="floating-whatsapp-btn" aria-label="Chat with Mogadisho Hospital on WhatsApp" title="WhatsApp Mogadisho Hospital">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

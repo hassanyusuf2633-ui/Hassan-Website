@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Departments | Mogadisho Hospital</title>
+  <meta name="description" content="Explore the specialized medical departments at Mogadisho Hospital: Cardiology, Pediatrics, Gynecology, Surgery, Internal Medicine, Dental, Radiology, Emergency & more.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <i class="fa-solid fa-location-dot"></i> <span data-i18n="topbar_loc">Yaqshid District, Mogadishu, Somalia</span>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-regular fa-clock"></i> <span data-i18n="topbar_timing">Emergency: 24/7 | OPD: Mon - Sun: 8:00 AM - 9:00 PM</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item">
+          <i class="fa-solid fa-phone-volume"></i> <span data-i18n="topbar_emergency_label">Emergency:</span> <a href="tel:+2540112468343">+2540112468343</a>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a>
+        </span>
+        <span class="topbar-badge" data-i18n="topbar_open_badge"><i class="fa-solid fa-circle-radiation"></i> 24/7 OPEN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN NAVIGATION BAR ==================== -->
+  <header class="navbar-wrapper">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-container" aria-label="Mogadisho Hospital Home">
+          <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-logo-img">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+          <li><a href="services.html" class="nav-link" data-i18n="nav_services">Our Services</a></li>
+          <li><a href="doctors.html" class="nav-link" data-i18n="nav_doctors">Doctors</a></li>
+          <li><a href="departments.html" class="nav-link active" data-i18n="nav_departments">Departments</a></li>
+          <li><a href="appointment.html" class="nav-link" data-i18n="nav_appointment">Appointment</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Language Switcher -->
+          <div class="lang-switch" id="langSwitchDesktop" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" title="English">
+              <span class="lang-flag">🇬🇧</span>
+              <span class="lang-code">EN</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="so" title="Af-Soomaali">
+              <span class="lang-flag">🇸🇴</span>
+              <span class="lang-code">SO</span>
+            </button>
+          </div>
+
+          <a href="appointment.html" class="btn btn-primary btn-book-appointment">
+            <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book an Appointment</span>
+          </a>
+          <button class="nav-toggle-btn" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" style="height: 42px; width: auto; object-fit: contain;">
+      </div>
+      <button class="mobile-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Language Switcher -->
+    <div class="lang-switch-mobile">
+      <div class="lang-switch" id="langSwitchMobile">
+        <button type="button" class="lang-btn active" data-lang="en">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-code">English</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="so">
+          <span class="lang-flag">🇸🇴</span>
+          <span class="lang-code">Soomaali</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span data-i18n="nav_home"><i class="fa-solid fa-house"></i> Home</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="about.html"><span data-i18n="nav_about"><i class="fa-solid fa-circle-info"></i> About Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="services.html"><span data-i18n="nav_services"><i class="fa-solid fa-stethoscope"></i> Our Services</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="doctors.html"><span data-i18n="nav_doctors"><i class="fa-solid fa-user-doctor"></i> Doctors</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="departments.html" class="active"><span data-i18n="nav_departments"><i class="fa-solid fa-hospital"></i> Departments</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="appointment.html"><span data-i18n="nav_appointment"><i class="fa-regular fa-calendar-check"></i> Appointment</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="contact.html"><span data-i18n="nav_contact"><i class="fa-solid fa-envelope"></i> Contact Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+    </nav>
+
+    <div class="mobile-nav-footer">
+      <a href="appointment.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book Appointment</span>
+      </a>
+      <a href="tel:+2540112468343" class="btn btn-emergency" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> <span data-i18n="emergency_call_btn">Emergency Call</span>
+      </a>
+      <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="chat_whatsapp">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== SUBPAGE HERO BANNER ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-angle-right"></i>
+          <span>Departments</span>
+        </nav>
+        <h1>Our Clinical Departments</h1>
+        <p>Mogadisho Hospital is organized into 11 modern clinical and diagnostic departments, each equipped with dedicated specialists and medical technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEPARTMENTS GRID ==================== -->
+  <section class="section-py bg-light-blue">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-badge">
+          <i class="fa-solid fa-hospital"></i> Specialized Care Units
+        </div>
+        <h2>11 Centers of Clinical Excellence</h2>
+        <p>Click on any department to view full details including key medical procedures, department head, clinic hours, and direct booking.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Department Filter Pills -->
+      <div class="filter-tags-scroll" style="justify-content: center; margin-bottom: 36px;">
+        <button class="filter-pill dept-filter-pill active" data-category="all">All Departments (11)</button>
+        <button class="filter-pill dept-filter-pill" data-category="clinical">Clinical & Surgical</button>
+        <button class="filter-pill dept-filter-pill" data-category="maternal">Maternal & Child</button>
+        <button class="filter-pill dept-filter-pill" data-category="diagnostic">Diagnostic & Support</button>
+        <button class="filter-pill dept-filter-pill" data-category="emergency">Emergency Care</button>
+      </div>
+
+      <div class="departments-grid">
+
+        <!-- 1. Cardiology -->
+        <div class="dept-card" data-category="clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80" alt="Cardiology Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-heart-pulse"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Cardiology</h3>
+            <p>Comprehensive diagnostic and therapeutic cardiovascular care: ECG, Echocardiography, hypertension management, and heart health screening.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">ECG / Echo</span>
+              <span class="dept-tag">Hypertension</span>
+              <span class="dept-tag">Heart Monitoring</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="cardiology">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Cardiology" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Pediatrics -->
+        <div class="dept-card" data-category="maternal clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=700&q=80" alt="Pediatrics Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-baby"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Pediatrics</h3>
+            <p>Compassionate care for infants, children, and teenagers including newborn monitoring, pediatric illness treatment, and WHO childhood immunizations.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Newborn Care</span>
+              <span class="dept-tag">Vaccinations</span>
+              <span class="dept-tag">Growth Clinic</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="pediatrics">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Pediatrics" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Gynecology and Obstetrics -->
+        <div class="dept-card" data-category="maternal clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Gynecology and Obstetrics">
+            <div class="dept-icon-circle"><i class="fa-solid fa-person-pregnant"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Gynecology & Obstetrics</h3>
+            <p>Full spectrum maternal healthcare, prenatal examinations, safe delivery suites, high-risk pregnancy management, and gynecological screening.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Safe Childbirth</span>
+              <span class="dept-tag">Prenatal Care</span>
+              <span class="dept-tag">Women's Health</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="gynecology">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Gynecology+and+Obstetrics" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. General Surgery -->
+        <div class="dept-card" data-category="clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=700&q=80" alt="General Surgery">
+            <div class="dept-icon-circle"><i class="fa-solid fa-scissors"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>General Surgery</h3>
+            <p>Modern sterile surgical theatres for elective, emergency, trauma, and abdominal procedures backed by experienced surgical consultants.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Surgical Suites</span>
+              <span class="dept-tag">Trauma Surgery</span>
+              <span class="dept-tag">Hernia & Appendix</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="surgery">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=General+Surgery" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Internal Medicine -->
+        <div class="dept-card" data-category="clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Internal Medicine">
+            <div class="dept-icon-circle"><i class="fa-solid fa-stethoscope"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Internal Medicine</h3>
+            <p>Specialized adult medical care for complex disorders, diabetes mellitus, liver and renal ailments, hypertension, and infectious diseases.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Diabetes Care</span>
+              <span class="dept-tag">Chronic Diseases</span>
+              <span class="dept-tag">Adult Wellness</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="internal">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Internal+Medicine" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Dentistry -->
+        <div class="dept-card" data-category="clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=80" alt="Dentistry Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-tooth"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Dentistry</h3>
+            <p>Comprehensive oral care including prophylactic scaling, painless tooth extractions, restorative fillings, root canals, and cosmetic dentistry.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Oral Surgery</span>
+              <span class="dept-tag">Root Canal</span>
+              <span class="dept-tag">Teeth Cleaning</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="dentistry">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Dentistry" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Dermatology -->
+        <div class="dept-card" data-category="clinical">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" alt="Dermatology Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-hand-dots"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Dermatology</h3>
+            <p>Clinical evaluation and targeted medical therapies for skin diseases, chronic eczema, acne, psoriasis, hair loss, and cutaneous allergies.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Eczema & Acne</span>
+              <span class="dept-tag">Allergy Care</span>
+              <span class="dept-tag">Skin Disorders</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="dermatology">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Dermatology" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Radiology & Imaging -->
+        <div class="dept-card" data-category="diagnostic">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=700&q=80" alt="Radiology Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-x-ray"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Radiology</h3>
+            <p>Advanced diagnostic medical imaging including digital X-rays, 3D/4D ultrasound, pelvic sonography, and emergency trauma scans.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Digital X-Ray</span>
+              <span class="dept-tag">3D/4D Ultrasound</span>
+              <span class="dept-tag">Color Doppler</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="radiology">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="appointment.html?dept=Radiology" class="btn btn-sm btn-primary">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Emergency Department -->
+        <div class="dept-card" data-category="emergency">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=700&q=80" alt="Emergency Department">
+            <div class="dept-icon-circle" style="color: var(--emergency-red);"><i class="fa-solid fa-truck-medical"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Emergency Department</h3>
+            <p>Continuous 24-hour trauma readiness, acute resuscitation, wound suture care, and stabilizing critical surgical and medical crises.</p>
+            <div class="dept-tags">
+              <span class="dept-tag" style="background: var(--emergency-soft); color: var(--emergency-red);">24/7 Trauma</span>
+              <span class="dept-tag">Immediate Triage</span>
+              <span class="dept-tag">Resuscitation</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="emergency">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="tel:+2540112468343" class="btn btn-sm btn-emergency">Call 24/7</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Laboratory Department -->
+        <div class="dept-card" data-category="diagnostic">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" alt="Laboratory Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-vial-virus"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Laboratory Department</h3>
+            <p>Computerized pathology, hematology, clinical biochemistry, and infectious disease diagnostics with rapid sample turnaround times.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">Automated CBC</span>
+              <span class="dept-tag">Serology & Viral</span>
+              <span class="dept-tag">Biochemistry</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="laboratory">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="contact.html" class="btn btn-sm btn-primary">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Pharmacy Department -->
+        <div class="dept-card" data-category="diagnostic">
+          <div class="dept-image">
+            <img src="https://images.unsplash.com/photo-1586015555751-63bb77f4322a?auto=format&fit=crop&w=700&q=80" alt="Pharmacy Department">
+            <div class="dept-icon-circle"><i class="fa-solid fa-pills"></i></div>
+          </div>
+          <div class="dept-card-body">
+            <h3>Pharmacy Department</h3>
+            <p>Licensed 24/7 hospital dispensary dispensing authentic, properly stored medications, patient dosing counseling, and clinical oversight.</p>
+            <div class="dept-tags">
+              <span class="dept-tag">24/7 Dispensary</span>
+              <span class="dept-tag">Genuine Stock</span>
+              <span class="dept-tag">Clinical Guidance</span>
+            </div>
+            <div class="dept-footer">
+              <button class="btn btn-sm btn-outline" data-dept-details="pharmacy">
+                <i class="fa-solid fa-circle-info"></i> Department Details
+              </button>
+              <a href="contact.html" class="btn btn-sm btn-primary">Contact</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEPARTMENT DETAILS MODAL POPUP ==================== -->
+  <div id="departmentModal" class="modal-overlay">
+    <div class="modal-content-card">
+      <button class="modal-close-btn" aria-label="Close dialog">&times;</button>
+      
+      <div style="margin-bottom: 20px; border-radius: var(--radius-lg); overflow: hidden; height: 200px; background: #e0f2fe;">
+        <img id="modalDeptImage" src="" alt="Department Image" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+
+      <h3 id="modalDeptTitle" style="font-size: 1.6rem; margin-bottom: 12px; color: var(--primary);"></h3>
+      <p id="modalDeptOverview" style="font-size: 0.96rem; color: var(--text-dark); margin-bottom: 20px; line-height: 1.6;"></p>
+
+      <div style="background-color: var(--light-blue); padding: 18px; border-radius: var(--radius-md); margin-bottom: 20px; border: 1px solid var(--border-color);">
+        <h5 style="margin-bottom: 10px; color: var(--primary-dark); font-size: 1rem;"><i class="fa-solid fa-stethoscope"></i> Key Treatments & Procedures:</h5>
+        <ul id="modalDeptServices" style="display: grid; grid-template-columns: 1fr; gap: 8px; font-size: 0.9rem;"></ul>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; font-size: 0.88rem;">
+        <div style="background: #F8FAFC; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+          <strong style="display: block; color: var(--text-muted); font-size: 0.78rem; text-transform: uppercase;">Lead Specialist:</strong>
+          <span id="modalDeptLead" style="font-weight: 700; color: var(--text-dark);"></span>
+        </div>
+        <div style="background: #F8FAFC; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+          <strong style="display: block; color: var(--text-muted); font-size: 0.78rem; text-transform: uppercase;">Operating Hours:</strong>
+          <span id="modalDeptTiming" style="font-weight: 700; color: var(--text-dark);"></span>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 14px;">
+        <a id="modalDeptBookBtn" href="appointment.html" class="btn btn-primary" style="flex: 1;">
+          <i class="fa-regular fa-calendar-check"></i> Book in this Department
+        </a>
+        <a href="tel:+2540112468343" class="btn btn-emergency">
+          <i class="fa-solid fa-phone"></i> Call Desk
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== EMERGENCY CTA BANNER ==================== -->
+  <section class="emergency-cta-bar">
+    <div class="container">
+      <div class="emergency-cta-flex">
+        <div class="emergency-cta-text">
+          <h3>Unsure Which Department You Need?</h3>
+          <p>Our triage nurses at Yaqshid District will assess your symptoms and guide you to the right department.</p>
+        </div>
+        <div class="emergency-cta-actions">
+          <a href="tel:+2540112468343" class="btn btn-white btn-lg">
+            <i class="fa-solid fa-phone"></i> Triage Hotline: +2540112468343
+          </a>
+          <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> Chat with Nurse
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo-box" aria-label="Mogadisho Hospital Home">
+            <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-footer-logo-img">
+          </a>
+          <p data-i18n="footer_desc">
+            Mogadisho Hospital is a modern, patient-first medical institution providing trustworthy, comprehensive, and compassionate healthcare to families across Mogadishu, Somalia.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Medical Doctors</a></li>
+            <li><a href="departments.html"><i class="fa-solid fa-angle-right"></i> Departments</a></li>
+            <li><a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Medical Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24/7 Emergency Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Maternal & Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> General Surgery</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Diagnostic Laboratory</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Ultrasound & Digital X-Ray</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Inpatient & Outpatient Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24-Hour Pharmacy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Hospital Contacts</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>Yaqshid District, Mogadishu, Somalia</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <a href="tel:+2540112468343">+2540112468343</a><br>
+              <a href="tel:+252617452633">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a><br>
+              WhatsApp: <a href="https://wa.me/252617452633" target="_blank">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-actions">
+            <a href="appointment.html" class="btn btn-primary btn-sm" style="flex: 1;">Book Online</a>
+            <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Chat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div>
+          &copy; 2026 <strong>MOGADISHO HOSPITAL</strong>. All Rights Reserved. "Your Health, Our Priority."
+        </div>
+        <div class="footer-bottom-links">
+          <a href="about.html">Privacy & Patient Rights</a>
+          <a href="contact.html">Emergency Guidelines</a>
+          <a href="appointment.html">Appointment Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WIDGETS ==================== -->
+  <div class="floating-widget-wrapper">
+    <a href="https://wa.me/2540112468343?text=Hello%20Mogadisho%20Hospital,%20I%20would%20like%20to%20inquire%20about%20a%20department." target="_blank" class="floating-whatsapp-btn" aria-label="Chat with Mogadisho Hospital on WhatsApp" title="WhatsApp Mogadisho Hospital">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

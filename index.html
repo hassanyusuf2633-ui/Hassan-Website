@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mogadisho Hospital | Quality Healthcare for a Healthier Tomorrow</title>
+  <meta name="description" content="Mogadisho Hospital in Yaqshid District, Mogadishu, Somalia. Your Health, Our Priority. Providing 24/7 emergency care, specialized doctors, modern diagnostics, and compassionate healthcare.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <i class="fa-solid fa-location-dot"></i> <span data-i18n="topbar_loc">Yaqshid District, Mogadishu, Somalia</span>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-regular fa-clock"></i> <span data-i18n="topbar_timing">Emergency: 24/7 | OPD: Mon - Sun: 8:00 AM - 9:00 PM</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item">
+          <i class="fa-solid fa-phone-volume"></i> <span data-i18n="topbar_emergency_label">Emergency:</span> <a href="tel:+2540112468343">+2540112468343</a>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a>
+        </span>
+        <span class="topbar-badge" data-i18n="topbar_open_badge"><i class="fa-solid fa-circle-radiation"></i> 24/7 OPEN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN NAVIGATION BAR ==================== -->
+  <header class="navbar-wrapper">
+    <div class="container">
+      <nav class="navbar">
+        <!-- Official Hospital Logo -->
+        <a href="index.html" class="logo-container" aria-label="Mogadisho Hospital Home">
+          <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-logo-img">
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+          <li><a href="services.html" class="nav-link" data-i18n="nav_services">Our Services</a></li>
+          <li><a href="doctors.html" class="nav-link" data-i18n="nav_doctors">Doctors</a></li>
+          <li><a href="departments.html" class="nav-link" data-i18n="nav_departments">Departments</a></li>
+          <li><a href="appointment.html" class="nav-link" data-i18n="nav_appointment">Appointment</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+        </ul>
+
+        <!-- Right Header Action (Language Switcher & Appointment Button) -->
+        <div class="nav-actions">
+          <!-- Language Switcher: Somali and English -->
+          <div class="lang-switch" id="langSwitchDesktop" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" title="English">
+              <span class="lang-flag">🇬🇧</span>
+              <span class="lang-code">EN</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="so" title="Af-Soomaali">
+              <span class="lang-flag">🇸🇴</span>
+              <span class="lang-code">SO</span>
+            </button>
+          </div>
+
+          <a href="appointment.html" class="btn btn-primary btn-book-appointment">
+            <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book an Appointment</span>
+          </a>
+          <button class="nav-toggle-btn" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" style="height: 42px; width: auto; object-fit: contain;">
+      </div>
+      <button class="mobile-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Language Switcher -->
+    <div class="lang-switch-mobile">
+      <div class="lang-switch" id="langSwitchMobile">
+        <button type="button" class="lang-btn active" data-lang="en">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-code">English</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="so">
+          <span class="lang-flag">🇸🇴</span>
+          <span class="lang-code">Soomaali</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="active"><span data-i18n="nav_home"><i class="fa-solid fa-house"></i> Home</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="about.html"><span data-i18n="nav_about"><i class="fa-solid fa-circle-info"></i> About Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="services.html"><span data-i18n="nav_services"><i class="fa-solid fa-stethoscope"></i> Our Services</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="doctors.html"><span data-i18n="nav_doctors"><i class="fa-solid fa-user-doctor"></i> Doctors</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="departments.html"><span data-i18n="nav_departments"><i class="fa-solid fa-hospital"></i> Departments</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="appointment.html"><span data-i18n="nav_appointment"><i class="fa-regular fa-calendar-check"></i> Appointment</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="contact.html"><span data-i18n="nav_contact"><i class="fa-solid fa-envelope"></i> Contact Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+    </nav>
+
+    <div class="mobile-nav-footer">
+      <a href="appointment.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book Appointment</span>
+      </a>
+      <a href="tel:+2540112468343" class="btn btn-emergency" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> <span data-i18n="emergency_call_btn">Emergency Call</span>
+      </a>
+      <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="chat_whatsapp">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== HERO BANNER SECTION ==================== -->
+  <section class="home-hero">
+    <div class="container">
+      <div class="home-hero-grid">
+        <!-- Hero Text -->
+        <div class="home-hero-content">
+          <div class="hero-welcome-badge">
+            <i class="fa-solid fa-star-of-life"></i> <span data-i18n="hero_badge">Welcome to Mogadisho Hospital</span>
+          </div>
+          <h1 data-i18n="hero_headline">Quality Healthcare for a <span>Healthier Tomorrow</span>.</h1>
+          <p class="hero-lead-text" data-i18n="hero_desc">
+            Mogadisho Hospital is a premier medical institution located in Yaqshid District, Mogadishu. We are dedicated to providing compassionate, patient-centered, and advanced clinical care guided by our enduring promise: <em>"Your Health, Our Priority."</em>
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="appointment.html" class="btn btn-white btn-lg">
+              <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book an Appointment</span>
+            </a>
+            <a href="tel:+2540112468343" class="btn btn-emergency btn-lg">
+              <i class="fa-solid fa-truck-medical"></i> <span data-i18n="hero_emergency_btn">Emergency: +2540112468343</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-indicators">
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="trust_emergency">24/7 Emergency Care</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="trust_doctors">Qualified Medical Specialists</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="trust_lab">Advanced Diagnostic Lab</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Box with Doctor Photo -->
+        <div class="hero-visual-card">
+          <div class="hero-image-wrapper">
+            <img src="images/doctor-hero.jpg" alt="Mogadisho Hospital Doctor" style="width: 100%; height: 500px; object-fit: cover; object-position: center 15%;">
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-hero-badge badge-top">
+            <div class="floating-badge-icon emergency-bg">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="floating-badge-info">
+              <h5 data-i18n="hero_floating_triage">Emergency Triage</h5>
+              <p data-i18n="hero_floating_triage_sub">Immediate 24/7 Response</p>
+            </div>
+          </div>
+
+          <div class="floating-hero-badge badge-bottom">
+            <div class="floating-badge-icon success-bg">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div class="floating-badge-info">
+              <h5 data-i18n="hero_floating_standards">Verified Care Standards</h5>
+              <p data-i18n="hero_floating_standards_sub">Certified Medical Professionals</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FLOATING QUICK ACTION STRIP ==================== -->
+  <section class="quick-action-strip">
+    <div class="container">
+      <div class="quick-action-grid">
+        <!-- Card 1: 24/7 Emergency -->
+        <div class="action-card card-emergency">
+          <div class="action-icon-circle">
+            <i class="fa-solid fa-truck-medical"></i>
+          </div>
+          <h3>24/7 Emergency Care</h3>
+          <p>Rapid trauma response, resuscitation, and round-the-clock urgent surgical care in Yaqshid District.</p>
+          <a href="tel:+2540112468343" class="action-link">
+            Call Emergency Desk <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Card 2: Book Appointment -->
+        <div class="action-card">
+          <div class="action-icon-circle">
+            <i class="fa-regular fa-calendar-check"></i>
+          </div>
+          <h3>Book Appointment</h3>
+          <p>Schedule your consultation with our specialist doctors online quickly without waiting in long queues.</p>
+          <a href="appointment.html" class="action-link">
+            Book Online <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Card 3: Find a Doctor -->
+        <div class="action-card">
+          <div class="action-icon-circle">
+            <i class="fa-solid fa-user-doctor"></i>
+          </div>
+          <h3>Find Our Doctors</h3>
+          <p>Search our experienced physicians, pediatricians, surgeons, cardiologists, and gynecologists.</p>
+          <a href="doctors.html" class="action-link">
+            Meet Doctors <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Card 4: Working Hours -->
+        <div class="action-card">
+          <div class="action-icon-circle">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <h3>Working Hours</h3>
+          <p>Emergency & Pharmacy: 24/7 Continuous.<br>Outpatient Clinics: Mon - Sun: 8:00 AM - 9:00 PM.</p>
+          <a href="contact.html" class="action-link">
+            View Hospital Schedule <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT HOSPITAL OVERVIEW ==================== -->
+  <section class="section-py bg-white">
+    <div class="container">
+      <div class="about-story-grid">
+        <div class="about-image-collage">
+          <div class="about-main-img">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" alt="Mogadisho Hospital Modern Facility">
+          </div>
+          <div class="about-floating-experience">
+            <h3>24/7</h3>
+            <p>Non-Stop Dedicated Healthcare Services</p>
+          </div>
+        </div>
+
+        <div class="about-content-col">
+          <div class="eyebrow-badge">
+            <i class="fa-solid fa-hospital"></i> About Mogadisho Hospital
+          </div>
+          <h2>Dedicated to Excellence in Clinical Care & Human Compassion</h2>
+          <p>
+            Mogadisho Hospital is established to deliver modern healthcare solutions to the families of Mogadishu and surrounding communities. Located in the accessible Yaqshid District, our facility brings together skilled medical specialists, modern diagnostic equipment, and a patient-centered care model.
+          </p>
+          <p>
+            We believe healthcare is a sacred trust. Whether you visit us for a routine health check, pediatric consultation, maternal care, or urgent medical treatment, our multidisciplinary team ensures you receive attentive, respectful, and evidence-based medical treatment.
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 32px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-circle-check" style="color: var(--accent); font-size: 1.1rem;"></i>
+              <span style="font-weight: 600; font-size: 0.95rem;">Patient-Focused Approach</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-circle-check" style="color: var(--accent); font-size: 1.1rem;"></i>
+              <span style="font-weight: 600; font-size: 0.95rem;">Sterile Surgical Theatres</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-circle-check" style="color: var(--accent); font-size: 1.1rem;"></i>
+              <span style="font-weight: 600; font-size: 0.95rem;">Automated Diagnostic Lab</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-circle-check" style="color: var(--accent); font-size: 1.1rem;"></i>
+              <span style="font-weight: 600; font-size: 0.95rem;">24-Hour Licensed Pharmacy</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="about.html" class="btn btn-primary">
+              Learn More About Us <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="contact.html" class="btn btn-secondary">
+              <i class="fa-solid fa-location-dot"></i> Visit Our Hospital
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATISTICS BANNER ==================== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Stat 1 -->
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <div class="stat-number" data-count="45" data-suffix="+">45+</div>
+          <div class="stat-label">Specialist Doctors & Medical Staff</div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-hospital-user"></i></div>
+          <div class="stat-number" data-count="11" data-suffix="">11</div>
+          <div class="stat-label">Modern Medical Departments</div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+          <div class="stat-number" data-count="85000" data-suffix="+">85,000+</div>
+          <div class="stat-label">Patients Treated with Care</div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+          <div class="stat-number" data-count="24" data-suffix="/7">24/7</div>
+          <div class="stat-label">Continuous Emergency & Trauma Care</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED SERVICES SECTION ==================== -->
+  <section class="section-py bg-light-blue">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-badge">
+          <i class="fa-solid fa-stethoscope"></i> Our Medical Specialities
+        </div>
+        <h2>Comprehensive Medical Services Under One Roof</h2>
+        <p>From primary healthcare and maternal wellness to acute emergency interventions and modern diagnostics, Mogadisho Hospital offers dependable healthcare.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Emergency Care -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=700&q=80" alt="Emergency Care">
+            <span class="service-category-tag">Critical Care</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-truck-medical"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>Emergency Care (24/7)</h3>
+            <p>Round-the-clock emergency room, trauma resuscitation, urgent wound management, and rapid acute stabilization.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> 24-hour trauma readiness</li>
+              <li><i class="fa-solid fa-check"></i> Point-of-care rapid triage</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated emergency physicians</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="tel:+2540112468343" class="btn btn-sm btn-emergency"><i class="fa-solid fa-phone"></i> Call 24/7</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Maternal and Child Care -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=700&q=80" alt="Maternal & Child Care">
+            <span class="service-category-tag">Maternity & Pediatrics</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-baby"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>Maternal & Child Healthcare</h3>
+            <p>Compassionate antenatal follow-ups, safe childbirth suites, newborn evaluation, and pediatric vaccinations.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Safe obstetric labor suites</li>
+              <li><i class="fa-solid fa-check"></i> Well-baby & growth monitoring</li>
+              <li><i class="fa-solid fa-check"></i> Prenatal screening & nutrition</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="appointment.html?dept=Gynecology+and+Obstetrics" class="btn btn-sm btn-primary">Book Care</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: General Medical Consultation -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80" alt="General Consultation">
+            <span class="service-category-tag">Primary Medicine</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-user-doctor"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>General Medical Consultation</h3>
+            <p>Comprehensive health examinations, routine evaluations, chronic condition tracking, and preventive medicine.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Thorough clinical assessments</li>
+              <li><i class="fa-solid fa-check"></i> Chronic illness management</li>
+              <li><i class="fa-solid fa-check"></i> Personalized treatment plans</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="appointment.html" class="btn btn-sm btn-primary">Book Visit</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4: Laboratory Services -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" alt="Laboratory Services">
+            <span class="service-category-tag">Diagnostics</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-vial-virus"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>Laboratory Services</h3>
+            <p>Automated clinical pathology, hematology, biochemistry, and microbiology delivering fast and accurate test results.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Fast-turnaround blood tests</li>
+              <li><i class="fa-solid fa-check"></i> Infectious disease panels</li>
+              <li><i class="fa-solid fa-check"></i> Strict quality controls</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="contact.html" class="btn btn-sm btn-primary">Lab Inquiries</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5: Surgical Services -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=700&q=80" alt="Surgical Services">
+            <span class="service-category-tag">Surgery</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-scissors"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>Surgical Services</h3>
+            <p>Sterile surgical operating rooms supporting general, trauma, abdominal, and elective surgical procedures.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Modern operating suites</li>
+              <li><i class="fa-solid fa-check"></i> Experienced surgical consultants</li>
+              <li><i class="fa-solid fa-check"></i> Post-operative recovery care</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="appointment.html?dept=General+Surgery" class="btn btn-sm btn-primary">Consult Surgeon</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6: Ultrasound and Imaging -->
+        <div class="service-card">
+          <div class="service-card-media">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=700&q=80" alt="Ultrasound and Imaging">
+            <span class="service-category-tag">Radiology</span>
+            <div class="service-icon-badge">
+              <i class="fa-solid fa-x-ray"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3>Ultrasound & Imaging</h3>
+            <p>High-resolution diagnostic sonography, digital X-rays, and Doppler scans aiding prompt clinical diagnoses.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> 3D/4D Obstetric ultrasound</li>
+              <li><i class="fa-solid fa-check"></i> Abdominal & soft tissue scans</li>
+              <li><i class="fa-solid fa-check"></i> Digital radiologist reporting</li>
+            </ul>
+            <div class="service-card-footer">
+              <a href="services.html" class="btn btn-sm btn-outline">Learn More</a>
+              <a href="appointment.html?dept=Radiology" class="btn btn-sm btn-primary">Book Scan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 48px;">
+        <a href="services.html" class="btn btn-primary btn-lg">
+          View All 11 Medical Services <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MEET OUR DOCTORS SECTION ==================== -->
+  <section class="section-py bg-white">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-badge">
+          <i class="fa-solid fa-user-doctor"></i> Medical Faculty
+        </div>
+        <h2>Meet Our Experienced Doctors</h2>
+        <p>Our dedicated medical professionals bring specialized expertise, clinical empathy, and high professional standards to patient care at Mogadisho Hospital.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="demo-content-notice">
+        <i class="fa-solid fa-circle-info"></i>
+        <div>
+          <strong>Demonstration Content:</strong> The doctor profiles below illustrate our staff directory layout. Real doctor profiles and schedules will be updated as finalized by Mogadisho Hospital administration.
+        </div>
+      </div>
+
+      <div class="doctors-grid">
+        <!-- Doctor 1: Dr. Ahmed -->
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-ahmed.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_5bff2e6b.jpg';" alt="Dr. Ahmed" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%;">
+            <span class="doctor-specialty-badge">Cardiology & Internal Medicine</span>
+            <span class="demo-watermark">Consultant Doctor</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Ahmed</h4>
+            <div class="doctor-qualification">MD, Consultant Physician & Cardiologist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>14+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Mon - Sat (8am - 3pm)</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Cardiology&doctor=Dr.+Ahmed" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2: Dr. Said -->
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-said.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_367906fd.jpg';" alt="Dr. Said" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%;">
+            <span class="doctor-specialty-badge">Emergency & Acute Care</span>
+            <span class="demo-watermark">Senior Specialist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Said</h4>
+            <div class="doctor-qualification">MBBS, Emergency Medicine Specialist</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>10+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>24/7 Trauma Rotation</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Emergency+Department&doctor=Dr.+Said" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3: Dr. Ali -->
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper">
+            <img src="images/dr-ali.jpg" onerror="this.onerror=null; this.src='file:///C:/Users/YVC 13/.gemini/antigravity/brain/1e358663-5450-4b27-a4f0-41abfac132e6/.user_uploaded/media_1794979427226_bc111a8c.jpg';" alt="Dr. Ali" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%;">
+            <span class="doctor-specialty-badge">Pediatrics & Clinical Medicine</span>
+            <span class="demo-watermark">Clinical Specialist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h4 class="doctor-name">Dr. Ali</h4>
+            <div class="doctor-qualification">MD, Clinical Specialist & Child Healthcare</div>
+            <div class="doctor-meta-list">
+              <div class="doctor-meta-item">
+                <i class="fa-solid fa-award"></i> <span>Experience: <strong>12+ Years</strong></span>
+              </div>
+              <div class="doctor-meta-item">
+                <i class="fa-regular fa-clock"></i> <span>Availability: <strong>Daily (9am - 4pm)</strong></span>
+              </div>
+            </div>
+            <div class="doctor-card-footer">
+              <a href="appointment.html?dept=Pediatrics&doctor=Dr.+Ali" class="btn btn-primary btn-sm" style="width: 100%;">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="doctors.html" class="btn btn-secondary btn-lg">
+          <i class="fa-solid fa-users"></i> Explore Full Doctors Directory
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PATIENT TESTIMONIALS ==================== -->
+  <section class="section-py bg-light-blue">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-badge">
+          <i class="fa-solid fa-comments"></i> Patient Voices
+        </div>
+        <h2>What Our Patients Say About Us</h2>
+        <p>Real stories of healing, compassionate attention, and trust from patients and families cared for at Mogadisho Hospital.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="stars-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "When my mother experienced sudden respiratory distress at 2:00 AM, Mogadisho Hospital’s emergency triage attended to her without delay. The oxygen therapy, calm demeanor of the physicians, and genuine care saved her life."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Mohamud Ali">
+            </div>
+            <div class="author-info">
+              <h5>Mohamud Ali</h5>
+              <p>Yaqshid Resident, Mogadishu</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="stars-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "I delivered my second baby here in the maternity wing. The midwife team and obstetrician were exceptionally gentle, attentive, and hygienic. The facility cleanliness and privacy gave my family immense peace of mind."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Ayan Farah">
+            </div>
+            <div class="author-info">
+              <h5>Ayan Farah</h5>
+              <p>Maternal Healthcare Patient</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="stars-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Booking online took less than two minutes. The lab results were ready within an hour, and the internal medicine doctor took the time to explain my cholesterol report thoroughly. Truly professional hospital service."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Ibrahim Nuur">
+            </div>
+            <div class="author-info">
+              <h5>Ibrahim Nuur</h5>
+              <p>Outpatient Consultation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LATEST NEWS & HEALTH TIPS ==================== -->
+  <section class="section-py bg-white">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-badge">
+          <i class="fa-regular fa-newspaper"></i> Health & Wellness
+        </div>
+        <h2>Latest Hospital News & Health Tips</h2>
+        <p>Stay informed with expert guidance from our clinical team to maintain wellness for you and your loved ones.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="news-grid">
+        <!-- Post 1 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=600&q=80" alt="Managing Blood Pressure">
+            <span class="news-date-badge">Health Education</span>
+          </div>
+          <div class="news-body">
+            <span class="news-category">Cardiovascular Wellness</span>
+            <h4>Understanding Blood Pressure: Silent Risks & Prevention</h4>
+            <p>Hypertension often develops without obvious symptoms. Discover daily habits, dietary tips, and when to consult a specialist to safeguard heart longevity.</p>
+            <a href="contact.html" class="action-link" style="margin-top: auto;">
+              Read Medical Guidance <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=600&q=80" alt="Pediatric Vaccines">
+            <span class="news-date-badge">Child Health</span>
+          </div>
+          <div class="news-body">
+            <span class="news-category">Immunization</span>
+            <h4>Childhood Vaccination Schedules: Protecting Our Children</h4>
+            <p>Routine immunization shields infants and youngsters against preventable ailments. Review our pediatric department’s complete vaccination roadmap.</p>
+            <a href="services.html" class="action-link" style="margin-top: auto;">
+              Explore Vaccine Services <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Maternal Wellness">
+            <span class="news-date-badge">Mother & Baby</span>
+          </div>
+          <div class="news-body">
+            <span class="news-category">Obstetrics Care</span>
+            <h4>Key Stages of Antenatal Care Every Expecting Mother Should Know</h4>
+            <p>Why scheduled prenatal visits, ultrasounds, and maternal vitamins are vital for ensuring both maternal health and full-term infant vitality.</p>
+            <a href="departments.html" class="action-link" style="margin-top: auto;">
+              Visit Maternity Unit <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EMERGENCY CTA BANNER ==================== -->
+  <section class="emergency-cta-bar">
+    <div class="container">
+      <div class="emergency-cta-flex">
+        <div class="emergency-cta-text">
+          <h3>Need Urgent Medical Assistance in Mogadishu?</h3>
+          <p>Our 24/7 Emergency and Trauma Centre in Yaqshid District is always on standby.</p>
+        </div>
+        <div class="emergency-cta-actions">
+          <a href="tel:+2540112468343" class="btn btn-white btn-lg">
+            <i class="fa-solid fa-phone"></i> Call Emergency: +2540112468343
+          </a>
+          <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo-box" aria-label="Mogadisho Hospital Home">
+            <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-footer-logo-img">
+          </a>
+          <p data-i18n="footer_desc">
+            Mogadisho Hospital is a modern, patient-first medical institution providing trustworthy, comprehensive, and compassionate healthcare to families across Mogadishu, Somalia.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-widget">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Medical Doctors</a></li>
+            <li><a href="departments.html"><i class="fa-solid fa-angle-right"></i> Departments</a></li>
+            <li><a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div class="footer-widget">
+          <h4>Medical Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24/7 Emergency Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Maternal & Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> General Surgery</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Diagnostic Laboratory</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Ultrasound & Digital X-Ray</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Inpatient & Outpatient Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24-Hour Pharmacy</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="footer-widget">
+          <h4>Hospital Contacts</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>Yaqshid District, Mogadishu, Somalia</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <a href="tel:+2540112468343">+2540112468343</a><br>
+              <a href="tel:+252617452633">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a><br>
+              WhatsApp: <a href="https://wa.me/252617452633" target="_blank">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-actions">
+            <a href="appointment.html" class="btn btn-primary btn-sm" style="flex: 1;">Book Online</a>
+            <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Chat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom copyright -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div>
+          &copy; 2026 <strong>MOGADISHO HOSPITAL</strong>. All Rights Reserved. "Your Health, Our Priority."
+        </div>
+        <div class="footer-bottom-links">
+          <a href="about.html">Privacy & Patient Rights</a>
+          <a href="contact.html">Emergency Guidelines</a>
+          <a href="appointment.html">Appointment Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WIDGETS ==================== -->
+  <div class="floating-widget-wrapper">
+    <a href="https://wa.me/2540112468343?text=Hello%20Mogadisho%20Hospital,%20I%20would%20like%20to%20inquire%20about%20medical%20services." target="_blank" class="floating-whatsapp-btn" aria-label="Chat with Mogadisho Hospital on WhatsApp" title="WhatsApp Mogadisho Hospital">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="main.js"></script>
+</body>
+</html>

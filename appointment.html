@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | Mogadisho Hospital</title>
+  <meta name="description" content="Schedule your medical appointment at Mogadisho Hospital in Yaqshid District, Mogadishu. Fast booking with specialist doctors, verification triage, and patient support.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <i class="fa-solid fa-location-dot"></i> <span data-i18n="topbar_loc">Yaqshid District, Mogadishu, Somalia</span>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-regular fa-clock"></i> <span data-i18n="topbar_timing">Emergency: 24/7 | OPD: Mon - Sun: 8:00 AM - 9:00 PM</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item">
+          <i class="fa-solid fa-phone-volume"></i> <span data-i18n="topbar_emergency_label">Emergency:</span> <a href="tel:+2540112468343">+2540112468343</a>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a>
+        </span>
+        <span class="topbar-badge" data-i18n="topbar_open_badge"><i class="fa-solid fa-circle-radiation"></i> 24/7 OPEN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN NAVIGATION BAR ==================== -->
+  <header class="navbar-wrapper">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-container" aria-label="Mogadisho Hospital Home">
+          <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-logo-img">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+          <li><a href="services.html" class="nav-link" data-i18n="nav_services">Our Services</a></li>
+          <li><a href="doctors.html" class="nav-link" data-i18n="nav_doctors">Doctors</a></li>
+          <li><a href="departments.html" class="nav-link" data-i18n="nav_departments">Departments</a></li>
+          <li><a href="appointment.html" class="nav-link active" data-i18n="nav_appointment">Appointment</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Language Switcher -->
+          <div class="lang-switch" id="langSwitchDesktop" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" title="English">
+              <span class="lang-flag">🇬🇧</span>
+              <span class="lang-code">EN</span>
+            </button>
+            <button type="button" class="lang-btn" data-lang="so" title="Af-Soomaali">
+              <span class="lang-flag">🇸🇴</span>
+              <span class="lang-code">SO</span>
+            </button>
+          </div>
+
+          <a href="tel:+2540112468343" class="btn btn-emergency">
+            <i class="fa-solid fa-phone"></i> <span data-i18n="emergency_hotline_btn">24/7 Hotline</span>
+          </a>
+          <button class="nav-toggle-btn" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" style="height: 42px; width: auto; object-fit: contain;">
+      </div>
+      <button class="mobile-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Language Switcher -->
+    <div class="lang-switch-mobile">
+      <div class="lang-switch" id="langSwitchMobile">
+        <button type="button" class="lang-btn active" data-lang="en">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-code">English</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="so">
+          <span class="lang-flag">🇸🇴</span>
+          <span class="lang-code">Soomaali</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span data-i18n="nav_home"><i class="fa-solid fa-house"></i> Home</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="about.html"><span data-i18n="nav_about"><i class="fa-solid fa-circle-info"></i> About Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="services.html"><span data-i18n="nav_services"><i class="fa-solid fa-stethoscope"></i> Our Services</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="doctors.html"><span data-i18n="nav_doctors"><i class="fa-solid fa-user-doctor"></i> Doctors</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="departments.html"><span data-i18n="nav_departments"><i class="fa-solid fa-hospital"></i> Departments</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="appointment.html" class="active"><span data-i18n="nav_appointment"><i class="fa-regular fa-calendar-check"></i> Appointment</span> <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="contact.html"><span data-i18n="nav_contact"><i class="fa-solid fa-envelope"></i> Contact Us</span> <i class="fa-solid fa-chevron-right"></i></a>
+    </nav>
+
+    <div class="mobile-nav-footer">
+      <a href="appointment.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-regular fa-calendar-check"></i> <span data-i18n="book_appointment_btn">Book Appointment</span>
+      </a>
+      <a href="tel:+2540112468343" class="btn btn-emergency" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> <span data-i18n="emergency_call_btn">Emergency Call</span>
+      </a>
+      <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="chat_whatsapp">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== SUBPAGE HERO BANNER ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-angle-right"></i>
+          <span>Appointment</span>
+        </nav>
+        <h1>Schedule Your Medical Appointment</h1>
+        <p>Book your consultation with our specialist doctors. Fill in your details below and our hospital triage team will contact you promptly to verify your appointment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== APPOINTMENT BOOKING SECTION ==================== -->
+  <section class="section-py bg-light-blue">
+    <div class="container">
+      <div class="appointment-section-grid">
+        
+        <!-- Main Booking Form Card -->
+        <div class="appointment-form-card">
+          <div style="margin-bottom: 24px;">
+            <div class="eyebrow-badge">
+              <i class="fa-regular fa-calendar-check"></i> Online Patient Registration
+            </div>
+            <h2>Patient Appointment Request</h2>
+            <p style="margin: 0;">Please complete the form below. All appointments are personally reviewed by our clinical desk to ensure appropriate specialist matching.</p>
+          </div>
+
+          <form id="appointmentForm" novalidate>
+            <!-- Name & Phone -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="patientName" class="form-label">Patient Full Name <span class="req">*</span></label>
+                <input type="text" id="patientName" class="form-control" placeholder="e.g. Abdi Mohamed Hassan" required>
+              </div>
+
+              <div class="form-group">
+                <label for="patientPhone" class="form-label">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="patientPhone" class="form-control" placeholder="e.g. +252 61 XXX XXXX" required>
+              </div>
+            </div>
+
+            <!-- Email & Department -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="patientEmail" class="form-label">Email Address (Optional)</label>
+                <input type="email" id="patientEmail" class="form-control" placeholder="name@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="appointmentDept" class="form-label">Select Department <span class="req">*</span></label>
+                <select id="appointmentDept" class="form-control" required>
+                  <option value="">-- Choose Medical Department --</option>
+                  <option value="Cardiology">Cardiology</option>
+                  <option value="Pediatrics">Pediatrics & Child Healthcare</option>
+                  <option value="Gynecology and Obstetrics">Gynecology and Obstetrics</option>
+                  <option value="General Surgery">General Surgery</option>
+                  <option value="Internal Medicine">Internal Medicine</option>
+                  <option value="Dentistry">Dentistry</option>
+                  <option value="Dermatology">Dermatology</option>
+                  <option value="Radiology">Radiology & Ultrasound</option>
+                  <option value="Emergency Department">Emergency Department</option>
+                  <option value="Laboratory Department">Laboratory Department</option>
+                  <option value="Pharmacy Department">Pharmacy Consultation</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Doctor & Date -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="appointmentDoctor" class="form-label">Select Doctor <span class="req">*</span></label>
+                <select id="appointmentDoctor" class="form-control" required>
+                  <option value="">-- Choose a Doctor (Select Dept First) --</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="appointmentDate" class="form-label">Preferred Appointment Date <span class="req">*</span></label>
+                <input type="date" id="appointmentDate" class="form-control" required>
+              </div>
+            </div>
+
+            <!-- Preferred Time -->
+            <div class="form-group">
+              <label for="appointmentTime" class="form-label">Preferred Appointment Time <span class="req">*</span></label>
+              <select id="appointmentTime" class="form-control" required>
+                <option value="">-- Select Preferred Time Window --</option>
+                <option value="Morning (8:30 AM - 10:30 AM)">Morning (8:30 AM - 10:30 AM)</option>
+                <option value="Mid-Day (10:30 AM - 12:30 PM)">Mid-Day (10:30 AM - 12:30 PM)</option>
+                <option value="Early Afternoon (1:30 PM - 3:30 PM)">Early Afternoon (1:30 PM - 3:30 PM)</option>
+                <option value="Late Afternoon (3:30 PM - 5:30 PM)">Late Afternoon (3:30 PM - 5:30 PM)</option>
+                <option value="Evening (5:30 PM - 8:30 PM)">Evening (5:30 PM - 8:30 PM)</option>
+              </select>
+            </div>
+
+            <!-- Reason for Visit -->
+            <div class="form-group">
+              <label for="appointmentReason" class="form-label">Reason for Visit / Main Symptoms <span class="req">*</span></label>
+              <textarea id="appointmentReason" class="form-control" placeholder="Briefly describe your symptoms, reason for consultation, or any existing medical history..." required></textarea>
+            </div>
+
+            <!-- Important Hospital Verification Disclaimer -->
+            <div class="verification-alert-box">
+              <h5><i class="fa-solid fa-shield-halved"></i> Notice Regarding Appointment Confirmation</h5>
+              <p style="margin: 0; font-size: 0.9rem; line-height: 1.55;">
+                Submitting this form records your request with Mogadisho Hospital. <strong>Please note:</strong> Your appointment is not finalized until our clinical triage desk contacts you via phone or WhatsApp to verify doctor availability and confirm your exact slot. If you are experiencing acute emergency symptoms, please call our 24/7 emergency line directly at <strong>+2540112468343</strong>.
+              </p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+              <i class="fa-regular fa-paper-plane"></i> Submit Appointment Request
+            </button>
+          </form>
+        </div>
+
+        <!-- Side Informational & Contact Card -->
+        <div>
+          <div class="appointment-side-card" style="margin-bottom: 24px;">
+            <div class="eyebrow-badge" style="margin-bottom: 12px;">
+              <i class="fa-solid fa-headset"></i> Immediate Assistance
+            </div>
+            <h3 style="margin-bottom: 10px;">Need Fast Confirmation?</h3>
+            <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 20px;">
+              You can contact our appointment coordinators directly by telephone or WhatsApp for fast same-day scheduling.
+            </p>
+
+            <a href="https://wa.me/2540112468343?text=Hello%20Mogadisho%20Hospital,%20I%20would%20like%20to%20book/confirm%20an%20appointment." target="_blank" class="contact-quick-pill">
+              <div class="pill-icon whatsapp-bg">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="pill-info">
+                <h6>WhatsApp Coordinator</h6>
+                <p>+2540112468343 (Instant Chat)</p>
+              </div>
+            </a>
+
+            <a href="https://wa.me/252617452633?text=Hello%20Mogadisho%20Hospital,%20I%20would%20like%20to%20confirm%20an%20appointment." target="_blank" class="contact-quick-pill">
+              <div class="pill-icon whatsapp-bg">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="pill-info">
+                <h6>WhatsApp Line 2</h6>
+                <p>+252617452633 (Instant Chat)</p>
+              </div>
+            </a>
+
+            <a href="tel:+2540112468343" class="contact-quick-pill">
+              <div class="pill-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="pill-info">
+                <h6>Main Phone Line</h6>
+                <p>+2540112468343 (Direct Call)</p>
+              </div>
+            </a>
+
+            <a href="tel:+252617452633" class="contact-quick-pill">
+              <div class="pill-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="pill-info">
+                <h6>Secondary Phone Line</h6>
+                <p>+252617452633 (Direct Call)</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- What to Bring Card -->
+          <div class="appointment-side-card">
+            <h4 style="margin-bottom: 14px; font-size: 1.15rem; color: var(--text-dark);">
+              <i class="fa-solid fa-clipboard-check" style="color: var(--accent); margin-right: 8px;"></i> What to Bring to Your Visit
+            </h4>
+            <ul class="service-features-list" style="border: none; padding: 0; margin-bottom: 0;">
+              <li><i class="fa-solid fa-circle-check"></i> Valid Government ID or Passport</li>
+              <li><i class="fa-solid fa-circle-check"></i> Previous medical records or lab test reports</li>
+              <li><i class="fa-solid fa-circle-check"></i> List of current prescription medications</li>
+              <li><i class="fa-solid fa-circle-check"></i> Please arrive 15 minutes before your slot</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== APPOINTMENT CONFIRMATION MODAL ==================== -->
+  <div id="appointmentConfirmModal" class="modal-overlay">
+    <div class="modal-content-card">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+
+      <div style="text-align: center; margin-bottom: 20px;">
+        <div style="width: 64px; height: 64px; background: var(--light-blue); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 14px; border: 2px solid rgba(8, 120, 185, 0.25);">
+          <i class="fa-regular fa-clock"></i>
+        </div>
+        <div class="booking-status-badge">
+          <i class="fa-solid fa-hourglass-half"></i> Request Received – Pending Hospital Verification
+        </div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 6px;">Thank You, Patient Request Recorded!</h3>
+        <p style="font-size: 0.94rem; color: var(--text-muted); margin: 0;">
+          Your booking submission has been logged into our registration triage system.
+        </p>
+      </div>
+
+      <!-- Verification Notice Alert -->
+      <div style="background-color: var(--warning-soft); border-left: 4px solid var(--warning-amber); padding: 14px 18px; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin-bottom: 20px; font-size: 0.88rem; color: #78350F; line-height: 1.55;">
+        <strong>Important Verification Notice:</strong> This appointment is <em>NOT YET CONFIRMED</em>. To guarantee doctor availability and maintain triage order, our hospital officer will contact you by phone or WhatsApp to finalize your exact appointment time.
+      </div>
+
+      <!-- Details Summary -->
+      <table class="booking-details-table">
+        <tbody>
+          <tr>
+            <td>Reference ID:</td>
+            <td id="modalRefCode" style="color: var(--primary); letter-spacing: 0.04em;"></td>
+          </tr>
+          <tr>
+            <td>Patient Name:</td>
+            <td id="modalPatientName"></td>
+          </tr>
+          <tr>
+            <td>Phone Number:</td>
+            <td id="modalPatientPhone"></td>
+          </tr>
+          <tr>
+            <td>Email Address:</td>
+            <td id="modalPatientEmail"></td>
+          </tr>
+          <tr>
+            <td>Department:</td>
+            <td id="modalDeptName"></td>
+          </tr>
+          <tr>
+            <td>Doctor:</td>
+            <td id="modalDoctorName"></td>
+          </tr>
+          <tr>
+            <td>Preferred Date:</td>
+            <td id="modalDate"></td>
+          </tr>
+          <tr>
+            <td>Preferred Time:</td>
+            <td id="modalTime"></td>
+          </tr>
+          <tr>
+            <td>Reason for Visit:</td>
+            <td id="modalReason"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Action buttons -->
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+        <a id="modalWhatsAppBtn" href="#" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+          <i class="fa-brands fa-whatsapp"></i> Confirm with Hospital via WhatsApp Now
+        </a>
+        <div style="display: flex; gap: 10px;">
+          <a href="tel:+2540112468343" class="btn btn-secondary" style="flex: 1;">
+            <i class="fa-solid fa-phone"></i> Call Hospital (+2540112468343)
+          </a>
+          <button id="modalDismissBtn" class="btn btn-outline" style="flex: 1;">
+            Done & Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo-box" aria-label="Mogadisho Hospital Home">
+            <img src="images/logo.jpg" alt="Mogadisho Hospital Logo" class="hospital-footer-logo-img">
+          </a>
+          <p data-i18n="footer_desc">
+            Mogadisho Hospital is a modern, patient-first medical institution providing trustworthy, comprehensive, and compassionate healthcare to families across Mogadishu, Somalia.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Medical Doctors</a></li>
+            <li><a href="departments.html"><i class="fa-solid fa-angle-right"></i> Departments</a></li>
+            <li><a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Medical Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24/7 Emergency Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Maternal & Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> General Surgery</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Diagnostic Laboratory</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Ultrasound & Digital X-Ray</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Inpatient & Outpatient Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> 24-Hour Pharmacy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Hospital Contacts</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>Yaqshid District, Mogadishu, Somalia</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <a href="tel:+2540112468343">+2540112468343</a><br>
+              <a href="tel:+252617452633">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              WhatsApp: <a href="https://wa.me/2540112468343" target="_blank">+2540112468343</a><br>
+              WhatsApp: <a href="https://wa.me/252617452633" target="_blank">+252617452633</a>
+            </div>
+          </div>
+          <div class="footer-contact-actions">
+            <a href="appointment.html" class="btn btn-primary btn-sm" style="flex: 1;">Book Online</a>
+            <a href="https://wa.me/2540112468343" target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Chat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div>
+          &copy; 2026 <strong>MOGADISHO HOSPITAL</strong>. All Rights Reserved. "Your Health, Our Priority."
+        </div>
+        <div class="footer-bottom-links">
+          <a href="about.html">Privacy & Patient Rights</a>
+          <a href="contact.html">Emergency Guidelines</a>
+          <a href="appointment.html">Appointment Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WIDGETS ==================== -->
+  <div class="floating-widget-wrapper">
+    <a href="https://wa.me/2540112468343?text=Hello%20Mogadisho%20Hospital,%20I%20have%20a%20question%20about%20booking%20an%20appointment." target="_blank" class="floating-whatsapp-btn" aria-label="Chat with Mogadisho Hospital on WhatsApp" title="WhatsApp Mogadisho Hospital">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
